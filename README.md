@@ -8,7 +8,7 @@ Found on the <a href="https://www.nebraskanewsservice.net/news/what-nebraskans-s
 <a href="https://github.com/MackenzieJEvans/Health_Departments_data/blob/main/state_mmr_kindergarten_2016_2025.csv">state_mmr_kindergarten_2016_2025.csv</a> shows recent and 10 year average rates for kindergarten MMR vaccinations by state from the CDC.
 
 
-<a href="https://github.com/MackenzieJEvans/Health_Departments_data/blob/main/MMR_by_county_5_yr_ave_from_John_Hopkins_Data.csv">MMR_by_county_5_yr_ave_from_John_Hopkins_Data.csv</a> shows vaccination rate data at the local county level with data from a GitHub <a href="https://github.com/CSSEGISandData/MMR_data/blob/main/mmr_data_us_counties_v2.csv"> </a> repo by <a href="https://publichealth.jhu.edu/ivac/resources/us-measles-tracker"> John Hopkins</a>.
+<a href="https://github.com/MackenzieJEvans/Health_Departments_data/blob/main/MMR_by_county_5_yr_ave_from_John_Hopkins_Data.csv">MMR_by_county_5_yr_ave_from_John_Hopkins_Data.csv</a> shows vaccination rate data at the local county level with data from a GitHub <a href="https://github.com/CSSEGISandData/MMR_data/blob/main/mmr_data_us_counties_v2.csv"> repo </a> by <a href="https://publichealth.jhu.edu/ivac/resources/us-measles-tracker"> John Hopkins</a>.
 
 
 Other information such as original press releases and a coroner report are also saved here. 
