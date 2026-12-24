@@ -1,4 +1,4 @@
-This archive is for my article: What Nebraskans should know about the national measles outbreak.
+This archive is for my article "What Nebraskans should know about the national measles outbreak".
 
 It can be found on the <a href="https://www.nebraskanewsservice.net/news/what-nebraskans-should-know-about-the-national-measles-outbreak/article_c3bd0045-5b1f-479e-856c-e24892810edc.html">Nebraska News Service Website</a> and on my  <a href="https://mackenziejevans.github.io/What%20Nebraskans%20should%20know%20about%20the%20national%20measles%20outbreak.html">portfolio</a>
 
