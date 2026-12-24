@@ -4,7 +4,7 @@ Measles Deaths -updates.csv includes measles deaths by months, location, date an
 
 state_mmr_kindergarten_2016_2025.csv shows recent and 10 year average rates for kindergarten MMR vaccinations by state.
 
-MMR_by_county_5_yr_ave_from_John_Hopkins_Data.csv shows vaccination rate data at the local county level with data from John Hopkins
+MMR_by_county_5_yr_ave_from_John_Hopkins_Data.csv shows vaccination rate data at the local county level with data from John Hopkins.
 
 Other information such as original press releases and a coroner report are also saved here. 
 
