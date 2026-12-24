@@ -1,6 +1,6 @@
-This archive is for my article: 
+This archive is for my article: What Nebraskans should know about the national measles outbreak.
 
-Found on the <a href="https://www.nebraskanewsservice.net/news/what-nebraskans-should-know-about-the-national-measles-outbreak/article_c3bd0045-5b1f-479e-856c-e24892810edc.html">Nebraska News Service Website</a> and on my  <a href="https://mackenziejevans.github.io/What%20Nebraskans%20should%20know%20about%20the%20national%20measles%20outbreak.html">portfolio</a>
+It can be found on the <a href="https://www.nebraskanewsservice.net/news/what-nebraskans-should-know-about-the-national-measles-outbreak/article_c3bd0045-5b1f-479e-856c-e24892810edc.html">Nebraska News Service Website</a> and on my  <a href="https://mackenziejevans.github.io/What%20Nebraskans%20should%20know%20about%20the%20national%20measles%20outbreak.html">portfolio</a>
 
 <a href="https://github.com/MackenzieJEvans/Health_Departments_data/blob/main/Measles%20Deaths%20-updates.csv"> Measles Deaths -updates.csv</a> includes measles deaths by months, location, date and age. The information comes from state health departments.
 
