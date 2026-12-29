@@ -10,6 +10,6 @@ I created this repo as a way to provide source links on my charts where multiple
 
 <a href="https://github.com/MackenzieJEvans/Health_Departments_data/blob/main/MMR_by_county_5_yr_ave_from_John_Hopkins_Data.csv">MMR_by_county_5_yr_ave_from_John_Hopkins_Data.csv</a> shows vaccination rate data at the local county level with data from a GitHub <a href="https://github.com/CSSEGISandData/MMR_data/blob/main/mmr_data_us_counties_v2.csv"> repo </a> by <a href="https://publichealth.jhu.edu/ivac/resources/us-measles-tracker"> John Hopkins</a>.
 
-<iframe title="Kindergarten MMR vaccination is below herd immunity in many places" aria-label="Choropleth map" id="datawrapper-chart-BIQPo" src="https://datawrapper.dwcdn.net/BIQPo/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="495" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+Here is a map made from 5 years of MMR data, expanded to the full country: https://www.datawrapper.de/_/BIQPo/  
 
 Last updated: December 23, 2026. 
