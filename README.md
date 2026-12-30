@@ -12,4 +12,4 @@ I created this repo as a way to provide source links on my charts where multiple
 
 Here is a map made from 5 years of MMR data, expanded to the full country: https://www.datawrapper.de/_/BIQPo/  
 
-Last updated: December 23, 2026. 
+Last updated: December 30, 2026. 
